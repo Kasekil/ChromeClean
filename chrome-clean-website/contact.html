@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a mobile detail with Chrome Clean in Springfield, MO. Choose your package, pick a date, and we'll come to you.">
+  <title>Book Now | Chrome Clean — Premium Mobile Detailing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">Chrome<span>Clean</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Book Now</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero bg-2">
+    <p class="label">Book Your Appointment</p>
+    <h1>Let's Get Your<br><span class="gold">Vehicle Done Right.</span></h1>
+    <p>Fill out the form below and we'll confirm your appointment within 24 hours. Simple. No pressure.</p>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section>
+    <div class="contact-wrap">
+
+      <!-- LEFT: INFO -->
+      <div class="contact-info">
+        <p class="label">Get In Touch</p>
+        <h2>We'd Love to<br>Hear From You</h2>
+        <div class="gold-line"></div>
+        <p>Whether you're ready to book or just want to ask a question — use the form, reach out directly, or connect on social. We'll get back to you fast.</p>
+
+        <div class="contact-detail">
+          <div class="detail-label">Phone</div>
+          <div class="detail-value"><a href="tel:4175217302" data-cms="contact_phone">417-521-7302</a></div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="detail-label">Email</div>
+          <div class="detail-value"><a href="mailto:chromeclean@outlook.com" data-cms="contact_email">chromeclean@outlook.com</a></div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="detail-label">Service Area</div>
+          <div class="detail-value" style="font-size:16px;line-height:1.8;font-weight:400;">
+            Springfield &nbsp;·&nbsp; Nixa<br>
+            Ozark &nbsp;·&nbsp; Republic<br>
+            Willard &nbsp;·&nbsp; Battlefield
+          </div>
+        </div>
+
+        <div class="contact-detail" style="border-bottom:none;margin-bottom:0;padding-bottom:0;">
+          <div class="detail-label">Hours</div>
+          <div class="detail-value" style="font-size:16px;font-weight:400;line-height:1.9;">
+            Mon – Sun: <span data-cms="contact_hours_weekday">5:00 AM – 9:00 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: FORM -->
+      <div class="form-card">
+        <p class="label" style="margin-bottom:28px;">Booking Request</p>
+
+        <form name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="booking">
+          <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
+
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" name="first_name" placeholder="John" required>
+            </div>
+            <div class="form-row">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" name="last_name" placeholder="Smith" required>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@email.com" required>
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(417) 555-0100" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="service">Service Package</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select a package...</option>
+              <option value="interior">Interior Revival</option>
+              <option value="signature">Signature Detail (Interior + Exterior)</option>
+              <option value="shield">Chrome Shield (Ceramic Coating)</option>
+              <option value="quote">Not sure — get me a quote</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="vehicle">Vehicle (Year, Make, Model)</label>
+            <input type="text" id="vehicle" name="vehicle" placeholder="e.g. 2021 Ford F-150" required>
+          </div>
+
+          <div class="form-row">
+            <label for="location">Your Address or City</label>
+            <input type="text" id="location" name="location" placeholder="e.g. 123 Oak St, Nixa, MO" required>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="date">Preferred Date</label>
+              <input type="date" id="date" name="preferred_date">
+              <p class="optional-note">Optional — we'll confirm availability</p>
+            </div>
+            <div class="form-row">
+              <label for="time">Preferred Time</label>
+              <select id="time" name="preferred_time">
+                <option value="" disabled selected>Any time...</option>
+                <option value="morning">Morning (8am – 12pm)</option>
+                <option value="afternoon">Afternoon (12pm – 4pm)</option>
+                <option value="flexible">Flexible</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="addons">Add-Ons or Special Requests</label>
+            <textarea id="addons" name="addons" placeholder="e.g. headlight restoration, pet hair, ceramic coating questions..."></textarea>
+          </div>
+
+          <button type="submit" class="form-submit">Submit Booking Request</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHAT HAPPENS NEXT -->
+  <section class="bg-2">
+    <div class="section-header center">
+      <p class="label">After You Submit</p>
+      <h2>What Happens Next</h2>
+      <div class="gold-line center"></div>
+    </div>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>We Review Your Request</h3>
+        <p>Within 24 hours, we'll review your booking details, confirm availability for your preferred date, and reach out with any questions.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>Appointment Confirmed</h3>
+        <p>You'll receive a confirmation with your appointment time and a reminder the day before. No deposit required — your word is enough.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>We Show Up, You Relax</h3>
+        <p>We arrive fully equipped and get to work. You don't have to do anything except hand over the keys and come back to a vehicle that looks brand new.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">Chrome<span>Clean</span></div>
+        <p>Premium mobile detailing serving the greater Springfield, Missouri area. We come to you.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Book Now</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Service Area</h5>
+        <p>Springfield &nbsp;·&nbsp; Nixa<br>Ozark &nbsp;·&nbsp; Republic<br>Willard &nbsp;·&nbsp; Battlefield</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Chrome Clean. All rights reserved.</p>
+      <p>Mobile Detailing &nbsp;·&nbsp; Springfield, MO</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# ─────────────────────────────────────────────────────────
+# SETUP REQUIRED:
+# 1. Push this folder to a GitHub repository
+# 2. Connect that repo to Netlify (not drag-and-drop)
+# 3. In Netlify dashboard: Identity → Enable Identity
+# 4. Identity → Registration → Invite Only
+# 5. Identity → Services → Enable Git Gateway
+# 6. Invite yourself as a user under Identity → Invite Users
+# Then go to yoursite.netlify.app/admin to log in
+# ─────────────────────────────────────────────────────────
+
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "content"
+    label: "Site Content"
+    files:
+
+      - name: "main"
+        label: "All Site Content"
+        file: "site-content.json"
+        fields:
+
+          - label: "Contact Information"
+            name: "contact"
+            widget: "object"
+            summary: "Phone, email, hours"
+            fields:
+              - label: "Phone Number"
+                name: "phone"
+                widget: "string"
+                hint: "e.g. (417) 555-0100"
+              - label: "Email Address"
+                name: "email"
+                widget: "string"
+              - label: "Hours — Mon to Sat"
+                name: "hours_weekday"
+                widget: "string"
+                hint: "e.g. 8am – 6pm"
+              - label: "Hours — Sunday"
+                name: "hours_weekend"
+                widget: "string"
+                hint: "e.g. 10am – 4pm  or  Closed"
+
+          - label: "Hero Section"
+            name: "hero"
+            widget: "object"
+            fields:
+              - label: "Headline"
+                name: "headline"
+                widget: "string"
+              - label: "Body Text"
+                name: "body"
+                widget: "text"
+              - label: "Primary Button Text"
+                name: "btn_primary"
+                widget: "string"
+              - label: "Secondary Button Text"
+                name: "btn_secondary"
+                widget: "string"
+
+          - label: "Trust Bar (4 Stats)"
+            name: "trust"
+            widget: "list"
+            min: 4
+            max: 4
+            fields:
+              - label: "Value / Number"
+                name: "value"
+                widget: "string"
+                hint: "e.g. 500+ or 5★"
+              - label: "Label"
+                name: "label"
+                widget: "string"
+                hint: "e.g. Vehicles Detailed"
+
+          - label: "Services"
+            name: "services"
+            widget: "object"
+            fields:
+
+              - label: "Interior Revival"
+                name: "interior"
+                widget: "object"
+                fields:
+                  - {label: "Service Name", name: "name", widget: "string"}
+                  - {label: "Homepage Card Description", name: "desc_short", widget: "text"}
+                  - {label: "Services Page Description", name: "desc_full", widget: "text"}
+                  - {label: "Price", name: "price", widget: "string", hint: "e.g. $149"}
+
+              - label: "Signature Detail"
+                name: "signature"
+                widget: "object"
+                fields:
+                  - {label: "Service Name", name: "name", widget: "string"}
+                  - {label: "Homepage Card Description", name: "desc_short", widget: "text"}
+                  - {label: "Services Page Description", name: "desc_full", widget: "text"}
+                  - {label: "Price", name: "price", widget: "string", hint: "e.g. $249"}
+
+              - label: "Chrome Shield"
+                name: "shield"
+                widget: "object"
+                fields:
+                  - {label: "Service Name", name: "name", widget: "string"}
+                  - {label: "Homepage Card Description", name: "desc_short", widget: "text"}
+                  - {label: "Services Page Description", name: "desc_full", widget: "text"}
+                  - {label: "Price", name: "price", widget: "string", hint: "e.g. $599"}
+
+          - label: "Add-On Services"
+            name: "addons"
+            widget: "list"
+            fields:
+              - {label: "Service Name", name: "name", widget: "string"}
+              - {label: "Price", name: "price", widget: "string"}
+
+          - label: "Testimonials (3 Reviews)"
+            name: "testimonials"
+            widget: "list"
+            min: 3
+            max: 3
+            fields:
+              - {label: "Review / Quote", name: "quote", widget: "text"}
+              - {label: "Customer Name", name: "author", widget: "string"}
+              - {label: "City", name: "city", widget: "string", hint: "e.g. Springfield, MO"}
+
+          - label: "CTA Banner"
+            name: "cta"
+            widget: "object"
+            fields:
+              - {label: "Headline", name: "headline", widget: "string"}
+              - {label: "Body Text", name: "body", widget: "text"}
+              - {label: "Button Text", name: "button", widget: "string"}

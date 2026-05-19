@@ -1,0 +1,58 @@
+{
+  "contact": {
+    "phone": "417-521-7302",
+    "email": "chromeclean@outlook.com",
+    "hours_weekday": "5:00 AM – 9:00 PM",
+    "hours_weekend": "5:00 AM – 9:00 PM"
+  },
+  "hero": {
+    "headline": "Your Vehicle Deserves Better Than Average",
+    "body": "Showroom-quality results delivered to your driveway. We bring the studio to you — no driving, no waiting, no compromise.",
+    "btn_primary": "Book Your Detail",
+    "btn_secondary": "View Services"
+  },
+  "trust": [
+    { "value": "500+", "label": "Vehicles Detailed" },
+    { "value": "5★",  "label": "Average Rating" },
+    { "value": "We Come to You", "label": "Fully Mobile" },
+    { "value": "Satisfaction", "label": "Guaranteed" }
+  ],
+  "services": {
+    "interior": {
+      "name": "Interior Revival",
+      "desc_short": "A deep dive inside your vehicle — vacuumed, shampooed, conditioned, and returned to like-new condition. Ideal for daily drivers that deserve fresh.",
+      "desc_full": "Everything inside your vehicle deep-cleaned, deodorized, and restored. Whether it's crumbs, stains, pet hair, or years of daily use — we handle it.",
+      "price": "[PRICE]"
+    },
+    "signature": {
+      "name": "Signature Detail",
+      "desc_short": "Our flagship full-service package. Interior + exterior. Hand wash, clay bar, polish, and protective seal. The standard by which others are measured.",
+      "desc_full": "Our most popular package. Full interior plus a meticulous exterior treatment — hand washed, clayed, polished, and sealed. This is what a truly clean car looks and feels like.",
+      "price": "[PRICE]"
+    },
+    "shield": {
+      "name": "Chrome Shield",
+      "desc_short": "The elite treatment. Ceramic coating application paired with paint correction for long-term protection that repels water, dirt, and UV damage for years.",
+      "desc_full": "The definitive protection package. We correct the paint, then lock it in with a professional-grade ceramic coating that keeps your vehicle looking showroom-fresh for years — not weeks.",
+      "price": "[PRICE]"
+    }
+  },
+  "addons": [
+    { "name": "Headlight Restoration",  "price": "[PRICE]" },
+    { "name": "Engine Bay Detail",       "price": "[PRICE]" },
+    { "name": "Tar & Iron Removal",      "price": "[PRICE]" },
+    { "name": "Fabric Guard Protection", "price": "[PRICE]" },
+    { "name": "Ozone Odor Treatment",    "price": "[PRICE]" },
+    { "name": "Rim Coating",             "price": "[PRICE]" }
+  ],
+  "testimonials": [
+    { "quote": "[Paste a real customer review here]", "author": "[Customer Name]", "city": "[City, MO]" },
+    { "quote": "[Paste a real customer review here]", "author": "[Customer Name]", "city": "[City, MO]" },
+    { "quote": "[Paste a real customer review here]", "author": "[Customer Name]", "city": "[City, MO]" }
+  ],
+  "cta": {
+    "headline": "Book Your Detail Today",
+    "body": "We're currently booking in Springfield, Nixa, Ozark, Republic, Willard, and Battlefield. Limited slots available each week.",
+    "button": "Reserve Your Spot"
+  }
+}
